@@ -12,8 +12,8 @@ This project is a Python-based Discord bot designed to assist with DevOps tasks 
 ### Installation
 1. Clone the repository:
    ```
-   git clone https://github.com/yourusername/generative-ai-devops-assistant.git
-   cd generative-ai-devops-assistant
+   git clone https://github.com/Goutham-1610/gendevops.git
+   cd gendevops/generative-ai-devops-assistant
    ```
 
 2. Create a virtual environment (optional but recommended):
